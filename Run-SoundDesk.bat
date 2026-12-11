@@ -1,10 +1,10 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-powershell.exe -NoLogo -NoProfile -STA -ExecutionPolicy Bypass -File "%~dp0SoundDesk.ps1"
-if errorlevel 1 (
-  echo.
-  echo SoundDesk could not start. Try launching this file as Administrator.
+if not exist "%~dp0SoundDesk.exe" (
+  echo SoundDesk.exe is missing. Download the app package or run Build-SoundDesk.bat.
   pause
+  exit /b 1
 )
+start "" "%~dp0SoundDesk.exe"
 endlocal
