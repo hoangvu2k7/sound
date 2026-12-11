@@ -1,0 +1,15 @@
+# User-specific SoundDesk state
+*.user
+*.bak
+
+# PowerShell/editor noise
+*.ps1xml
+*.tmp
+Thumbs.db
+Desktop.ini
+
+# Build/archive output
+bin/
+obj/
+release/
+*.zip
